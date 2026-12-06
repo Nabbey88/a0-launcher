@@ -3,7 +3,7 @@
   "private": true,
   "description": "Native desktop packaging toolchain for Agent Zero Launcher.",
   "dependencies": {
-    "electron": "^42.5.1",
+    "electron": "^42.11.16",
     "electron-builder": "^26.15.6"
   }
 }
